@@ -20,9 +20,9 @@
   "devDependencies": {
     "@changesets/cli": "^2.27.1",
     "@eslint/js": "^9.39.1",
-    "@rosen-bridge/changeset-formatter": "^2.0.1",
+    "@rosen-bridge/changeset-formatter": "^2.1.0",
     "@trivago/prettier-plugin-sort-imports": "^5.2.2",
-    "@types/node": "^22.18.0",
+    "@types/node": "^24.19.4",
     "@typescript-eslint/eslint-plugin": "^8.43.0",
     "@typescript-eslint/parser": "^8.43.0",
     "eslint": "^9.35.0",
@@ -37,7 +37,7 @@
     "typescript": "^5.8.3"
   },
   "engines": {
-    "node": ">=22.18.0",
-    "npm": "11.6.2"
+    "node": "^24.24.0",
+    "npm": "^11.21.3"
   }
 }
